@@ -71,73 +71,73 @@ The global Governance, Risk, and Compliance (GRC) software market is estimated a
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   AGPL-3.0 open-source policy acknowledgment and e-signature platform generating verifiable audit evidence for personnel compliance.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   GPL-2.0 unified open-source XDR and SIEM platform featuring built-in File Integrity Monitoring (FIM), configuration assessment, and regulatory compliance dashboards (PCI-DSS, GDPR, HIPAA, NIST 800-53).
 
-- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Apache-2.0 open-source cloud security and continuous compliance tool performing hundreds of automated security and regulatory checks (ISO 27001, SOC 2, GDPR, HIPAA, NIST) across AWS, Azure, GCP, and Kubernetes.
 
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   MIT-licensed automated PII/PHI discovery and anonymization engine supporting GDPR and India DPDP Act data-privacy compliance audits.
 
-- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated Apache-2.0 policy-as-code engine enforcing continuous governance guardrails across Kubernetes clusters, Terraform plans, and microservices.
 
-- **[OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Apache-2.0 open-source cyber threat intelligence platform structuring threat data, risk indicators, and regulatory incident reporting workflows.
 
-- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   CNCF graduated Apache-2.0 Kubernetes-native policy engine validating, mutating, and generating compliance guardrails without learning a new language.
 
-- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   AGPL-3.0 / Apache-2.0 continuous cloud compliance-as-code engine evaluating AWS, Azure, GCP, Kubernetes, and GitHub against CIS, SOC 2, HIPAA, and PCI benchmarks via SQL.
 
-- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   GPL-3.0 open-source learning management system widely used for mandatory security awareness training and verifiable personnel compliance tracking.
 
-- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   CNCF incubating Apache-2.0 rules engine for cloud governance, continuous compliance enforcement, resource tagging, encryption enforcement, and automated remediation across multi-cloud accounts.
 
-- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com/DefectDojo/django-DefectDojo)** [![GitHub stars](https://img.shields.io/github/stars/DefectDojo/django-DefectDojo?style=social&color=white)](https://github.com/DefectDojo/django-DefectDojo/stargazers)  
+- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com/DefectDojo/django-DefectDojo)** [![GitHub_Stars](https://img.shields.io/github/stars/DefectDojo/django-DefectDojo?style=social&color=white)](https://github.com/DefectDojo/django-DefectDojo/stargazers)  
   BSD-3-Clause open-source Application Security Posture Management (ASPM) and vulnerability management hub deduplicating findings from 150+ scanners for audit evidence and risk tracking.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   AGPL-3.0 one-stop open-source GRC platform featuring 100+ built-in compliance frameworks (ISO 27001, SOC 2, NIST CSF, GDPR, HIPAA, DORA, PCI-DSS), risk registers, asset mapping, and audit dashboards.
 
-- **[Dependency-Track (`DependencyTrack/dependency-track`)](https://github.com/DependencyTrack/dependency-track)** [![GitHub stars](https://img.shields.io/github/stars/DependencyTrack/dependency-track?style=social&color=white)](https://github.com/DependencyTrack/dependency-track/stargazers)  
+- **[Dependency-Track (`DependencyTrack/dependency-track`)](https://github.com/DependencyTrack/dependency-track)** [![GitHub_Stars](https://img.shields.io/github/stars/DependencyTrack/dependency-track?style=social&color=white)](https://github.com/DependencyTrack/dependency-track/stargazers)  
   OWASP Apache-2.0 Software Bill of Materials (SBOM) analysis platform managing third-party software supply-chain risk and license compliance.
 
-- **[Chef InSpec (`inspec/inspec`)](https://github.com/inspec/inspec)** [![GitHub stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
+- **[Chef InSpec (`inspec/inspec`)](https://github.com/inspec/inspec)** [![GitHub_Stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
   Apache-2.0 open-source human-readable compliance-as-code testing framework verifying server, cloud, and container configurations against security and audit baselines.
 
-- **[OpenSCAP (`OpenSCAP/openscap`)](https://github.com/OpenSCAP/openscap)** [![GitHub stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
+- **[OpenSCAP (`OpenSCAP/openscap`)](https://github.com/OpenSCAP/openscap)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
   LGPL-2.1 NIST-certified open-source security compliance and vulnerability auditing framework evaluating Linux servers and containers against CIS Benchmarks, DISA STIGs, and PCI-DSS.
 
-- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
+- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub_Stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
   Apache-2.0 policy generator and compliance automation toolkit by StrongDM transforming Markdown policies and YAML procedures into auditor-ready SOC 2 and ISO 27001 handbooks.
 
-- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
+- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub_Stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
   AGPL-3.0 open-source anonymous ethics and whistleblowing portal compliant with the EU Whistleblower Directive and ISO 37002 for corporate governance and misconduct reporting.
 
-- **[Powerpipe (`turbot/powerpipe`)](https://github.com/turbot/powerpipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/powerpipe?style=social&color=white)](https://github.com/turbot/powerpipe/stargazers)  
+- **[Powerpipe (`turbot/powerpipe`)](https://github.com/turbot/powerpipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/powerpipe?style=social&color=white)](https://github.com/turbot/powerpipe/stargazers)  
   AGPL-3.0 cloud compliance-as-code dashboards and benchmark runner (Vanta/Drata technical evidence alternative) powered by Steampipe.
 
-- **[Compliance Trestle (`oscal-compass/compliance-trestle`)](https://github.com/oscal-compass/compliance-trestle)** [![GitHub stars](https://img.shields.io/github/stars/oscal-compass/compliance-trestle?style=social&color=white)](https://github.com/oscal-compass/compliance-trestle/stargazers)  
+- **[Compliance Trestle (`oscal-compass/compliance-trestle`)](https://github.com/oscal-compass/compliance-trestle)** [![GitHub_Stars](https://img.shields.io/github/stars/oscal-compass/compliance-trestle?style=social&color=white)](https://github.com/oscal-compass/compliance-trestle/stargazers)  
   Apache-2.0 IBM-originated Python framework and CLI for managing compliance-as-code artifacts using NIST's Open Security Controls Assessment Language (OSCAL) in Git workflows.
 
-- **[Verinice (`SerNet/verinice`)](https://github.com/SerNet/verinice)** [![GitHub stars](https://img.shields.io/github/stars/SerNet/verinice?style=social&color=white)](https://github.com/SerNet/verinice/stargazers)  
+- **[Verinice (`SerNet/verinice`)](https://github.com/SerNet/verinice)** [![GitHub_Stars](https://img.shields.io/github/stars/SerNet/verinice?style=social&color=white)](https://github.com/SerNet/verinice/stargazers)  
   GPL-3.0 open-source Information Security Management System (ISMS) tool tailored for ISO/IEC 27001, BSI IT-Grundschutz, and GDPR data-protection impact assessments (DPIAs).
 
-- **[GovReady-Q (`GovReady/govready-q`)](https://github.com/GovReady/govready-q)** [![GitHub stars](https://img.shields.io/github/stars/GovReady/govready-q?style=social&color=white)](https://github.com/GovReady/govready-q/stargazers)  
+- **[GovReady-Q (`GovReady/govready-q`)](https://github.com/GovReady/govready-q)** [![GitHub_Stars](https://img.shields.io/github/stars/GovReady/govready-q?style=social&color=white)](https://github.com/GovReady/govready-q/stargazers)  
   AGPL-3.0 OSCAL-native compliance automation platform guiding teams through structured System Security Plans (SSPs), control assessments, and continuous audit readiness.
 
-- **[MONARC (`monarc-project/MonarcAppFO`)](https://github.com/monarc-project/MonarcAppFO)** [![GitHub stars](https://img.shields.io/github/stars/monarc-project/MonarcAppFO?style=social&color=white)](https://github.com/monarc-project/MonarcAppFO/stargazers)  
+- **[MONARC (`monarc-project/MonarcAppFO`)](https://github.com/monarc-project/MonarcAppFO)** [![GitHub_Stars](https://img.shields.io/github/stars/monarc-project/MonarcAppFO?style=social&color=white)](https://github.com/monarc-project/MonarcAppFO/stargazers)  
   AGPL-3.0 open-source risk analysis and ISO 27005 / EBIOS RM governance platform enabling organizations to conduct repeatable, quantitative information-security risk assessments.
 
-- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
+- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub_Stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
   MPL-2.0 lightweight, self-hosted Enterprise Risk Management (ERM) platform designed for tracking risk registers, mitigation plans, governance frameworks, and management reviews.
 
 ## ⭐ Star History
